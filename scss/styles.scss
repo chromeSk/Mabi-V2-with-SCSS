@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import 'mobile';
+@import 'mixins';
+
+
+body{
+    font-family: Roboto;
+    background-color: #475569;
+}
+
+.container {
+    padding: 80px;
+    @include flex-just;
+    gap: 80px;
+}
+
+.title {
+    font-size: 56px;
+    color: #0F172A;
+    margin-bottom: 32px;
+}
+
+.text {
+    color: #0F172A;
+    font-size: 20px;
+}
+
+.header{
+    @include flex-just;
+    padding: 24px 80px;
+    &__cnt{
+        @include flex-align;
+        gap: 48px;
+    }
+    &__logo {
+        width: 108px;
+    }
+    &__menu{
+        display: flex;
+        gap: 48px;
+    }
+    &__link {
+        text-decoration: none;
+        color: white;
+        font-size: 16px;
+        &:hover{
+            transform: scale(1.1);
+        }
+    }
+    &__btn {
+        padding: 12px 28px;
+        border-radius: 40px;
+        background: transparent;
+        border: 2px solid white;
+        color: white;
+        font-weight: 700;
+        &:hover{
+            cursor: pointer;
+            transform: scale(1.1);
+        }
+    }
+    &__btn--white{
+        background-color: white;
+        color: #000000;
+    }
+    &__link--selected{
+        border-bottom: 2px solid white;
+    }
+    &__buttons {
+        gap: 18px;
+        display: flex;
+    }
+    &__mobile{
+        cursor: pointer;
+        display: none;
+    }
+}
+
+.hero{
+    height: 100vh;
+    padding-left: 59px;
+    &__cnt{
+        max-width: 634px;
+    }
+    &__title{
+        font-size: 52px;
+        color: #fff;
+        margin-bottom: 8px;
+        font-weight: 700;
+    }
+    &__subtitle{
+        font-size: 40px;
+        margin: 0;
+        color: #CBD5E1;
+        margin-bottom: 32px;
+    }
+    &__text{
+        font-size: 16px;
+        color: #fff;
+        margin-bottom: 32px;
+    }
+    &__btn{
+        padding: 12px 28px;
+        border-radius: 40px;
+        background: transparent;
+        border: 2px solid white;
+        color: white;
+        font-weight: 700;
+    }
+}
+
+.part{
+    padding: 80px 0;
+    background-color: #F1F5F9;
+    @include flex-align;
+    flex-direction: column;
+    gap: 50px;
+    &__cnt{
+        @include flex-align;
+        gap: 80px;
+    }
+}
+
+.about{
+    padding: 80px 0;
+    background-color: #FFF;
+    @include flex-align;
+    flex-direction: column;
+    gap: 50px;
+    &__cnt{
+        @include flex-align;
+        gap: 80px;
+        justify-content: center;
+    }
+    &__card{
+        border: 5px solid #9CA3AF;
+        text-align: center;
+        padding: 32px;
+        border-radius: 10px;
+        width: 18%;
+}
+}
+
+.turpis{
+    background-color: #F1F5F9;
+    &__cnt{
+    max-width: 500px;
+    }
+}
+
+.sapiem {
+    background-color: #F1F5F9;
+    &__cnt {
+        max-width: 700px;
+    }
+}
+
+.non {
+    background-color: #F1F5F9;
+    &__cnt{
+        max-width: 700px;
+    }
+}
+
+.app {
+    padding-left: 59px;
+    &__cnt {
+        max-width: 634px;
+    }
+    &__title {
+        font-size: 52px;
+        color: #fff;
+        margin-bottom: 8px;
+        font-weight: 700;
+    }
+    &__text {
+        font-size: 24px;
+        color: #fff;
+        margin-bottom: 32px;
+    }
+    &__btn {
+        padding: 20px 48px;
+        border-radius: 40px;
+        background: transparent;
+        border: 2px solid white;
+        color: white;
+        font-weight: 700;
+        font-size: 24px;
+    }
+}
+
+.footer {
+    padding: 0 80px;
+    &__top {
+        padding: 48px 48px;
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        border-bottom: 1px solid #334155;
+    }
+    &__logo {
+        width: 70px;
+    }
+    &__links {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    &__link {
+        text-decoration: none;
+        color: #FFF;
+        font-size: 16px; 
+        &:hover{
+            text-decoration: underline;
+        }
+    } 
+    &__bottom {
+        @include flex-just;
+        padding: 37px 0;
+        color: #FFF;
+    }
+    &__text {
+        color: #FFF;
+        font-size: 16px;
+    }
+    &__info {
+        @include flex-align;   
+        gap: 32px;
+    }
+    &__info-link {
+        color: #FFF;
+        font-size: 16px;
+        text-decoration: none;
+    }
+    &__lang {
+        background-color: transparent;
+        border: none;
+        color: #FFF;
+        @include flex-align;
+        font-size: 16px;
+        gap: 8px;
+    }
+}
+
+.link-main {
+    font-weight: 700;
+}
+
